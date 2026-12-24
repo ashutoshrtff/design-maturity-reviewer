@@ -1,7 +1,7 @@
 # Design Maturity Coverage: Confluence Page 123456
 
-**Authoritative Baseline**: `origin/main` (9cadb318)  
-**Rollup Generated**: 2026-12-23T08:05:57.730081+00:00  
+**Authoritative Baseline**: `origin/main` (0399448a)  
+**Rollup Generated**: 2026-12-24T08:04:46.502785+00:00  
 **Headline Implemented Coverage**: **12.5%**  
 
 ### Maturity Status Summary
